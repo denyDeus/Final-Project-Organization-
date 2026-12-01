@@ -1,0 +1,238 @@
+* {
+    font-family: 'roboto';
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    color: #fefefe;
+    width: 90%;
+    height: 50px;
+    border-radius: 1rem;
+    margin-top: 30px;
+    background-color: rgba(239, 230, 230, 0.253);
+    backdrop-filter: blur(3px);
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.1),
+                -8px -8px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    position: fixed;
+    z-index: 100;
+}
+
+.logo {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.menu {
+    width: 50%;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    height: 50px;
+}
+
+.menu ul li {
+    list-style: none;
+    margin-right: 30px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fefefe;
+    font-size: 1rem;
+    position: relative;
+}
+
+.menu ul li a::after {
+    content: '';
+    bottom: -3px;
+    display: block;
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background-color: #fefefe;
+    left: 50%;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+}
+
+.menu ul li a:hover,
+.menu ul li a:hover::after,
+.menu ul li a.active::after,
+.menu ul li a.active {
+    width: 100%;
+    left: 0;
+    font-weight: bold;
+}
+
+.search-bar {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-bar p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-right: 10px;
+}
+
+.search-bar input {
+    background-color: #fefefe;
+    outline: none;
+    padding: 5px;
+    border-top-left-radius: 13px;
+    border-bottom-left-radius: 13px;
+    border: none;
+}
+
+.search-bar .search-icon {
+    background-color: #fefefe;
+    outline: none;
+    border-top-right-radius: 13px;
+    border-bottom-right-radius: 13px;
+    border: none;
+    color: #333;
+    font-size: 1rem;
+    padding: 5.5px;
+    display: flex;
+    align-items: center;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+}
+
+main .left-section {
+    background: linear-gradient(#1c584c, #133b33);
+    color: #fefefe;
+    position: relative;
+}
+
+main .left-section h2 {
+    margin-left: 30%;
+    margin-top: 150px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+
+main .left-section h1 {
+    margin-left: 30%;
+    margin-top: 22px;
+    font-size: 2.1rem;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    z-index: 100;
+    position: absolute;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+main .left-section p {
+    margin-left: 30%;
+    margin-top: 120px;
+    margin-right: 20px;
+    opacity: 0.7;
+}
+
+main .left-section .shape {
+    height: 60px;
+    width: 240px;
+    position: absolute;
+    left: 80%;
+    top: 215px;
+    z-index: 1;
+    border-radius: 5px;
+    background: linear-gradient(#1c584c, #133b33);
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.3),
+                -8px -8px 15px rgba(0, 0, 0, 0.2);
+}
+
+main .left-section .explore-btn {
+    margin-left: 30%;
+    margin-top: 30px;
+    padding: 13px;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    border-radius: 10px;
+    width: 300px;
+    background-color: rgba(239, 230, 230, 0.354);
+    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.1),
+                -8px -8px 15px rgba(0, 0, 0, 0.05);
+    border: none;
+    cursor: pointer;
+    color: #fefefe;
+    transition: 0.3s ease;
+}
+
+.left-section .social-media-icons {
+    height: 200px;
+    width: 40px;
+    position: absolute;
+    top: 300px;
+    left: 90px;
+}
+
+.left-section .social-media-icons .icons {
+    display: block;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    transition: 0.15s ease;
+}
+
+.left-section .social-media-icons .icons:hover {
+    transform:scale(1.3)
+}
+
+main .right-section {
+    background-image: url(Home.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+main .right-section .pre-next-btn {
+    padding: 7px 13px;
+    border-radius: 5px;
+    border: 1px solid #fefefe;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.5));
+    color: #fefefe;
+    transition: 0.1s ease;
+}
+
+main .right-section .left {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+}
+
+main .right-section .right {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+}
+
+main button:hover {
+    opacity: 0.8;
+}
